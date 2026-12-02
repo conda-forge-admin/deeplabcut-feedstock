@@ -31,8 +31,6 @@ requirements:
     - einops
     - filelock >=3.12,<4.2
     - filterpy >=1.4.4,<2
-    - if: osx
-      then: h5py >=3.15.1
     - huggingface_hub >=0.23
     - imageio-ffmpeg
     - matplotlib-base >=3.3,!=3.7,!=3.7.1
