@@ -22,9 +22,10 @@ build:
 requirements:
   host:
     - python  ${{ python_min }}.*
+    - setuptools >=61
     - pip
   run:
-    - python >=3.10
+    - python >=${{ python_min }}
     - albumentations <=1.4.3
     - dlclibrary >=0.0.12
     - einops
